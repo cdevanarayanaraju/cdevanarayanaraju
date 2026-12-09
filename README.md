@@ -4,9 +4,7 @@
 
 <code>AI DEVELOPER &nbsp;|&nbsp; DESIGNER &nbsp;|&nbsp; BUILDER</code>
 
-<br>
-
-**Think with purpose. Build with precision.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1400&color=D6B46A&center=true&vCenter=true&width=640&height=30&lines=Think+with+purpose.+Build+with+precision.;Computer+vision+%C2%B7+Machine+learning+%C2%B7+Python;Designing+with+intention." alt="Think with purpose. Build with precision." />
 
 I build intelligent systems, explore emerging technology and turn ideas into refined digital experiences.
 
@@ -18,7 +16,7 @@ I build intelligent systems, explore emerging technology and turn ideas into ref
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ### <code>01</code>&nbsp; ABOUT
 
@@ -54,7 +52,7 @@ I like understanding how things work, then building practical projects that appl
 </tr>
 </table>
 
----
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ### <code>02</code>&nbsp; TECHNOLOGY STACK
 
@@ -90,9 +88,18 @@ I like understanding how things work, then building practical projects that appl
 </tr>
 </table>
 
+<table>
+<tr><td colspan="3" align="center"><code>GRAPHIC DESIGN</code></td></tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=ps" width="52" height="52" alt="Photoshop" /><br><sub><b>Photoshop</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=illustrator" width="52" height="52" alt="Illustrator" /><br><sub><b>Illustrator</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=canva" width="52" height="52" alt="Canva" /><br><sub><b>Canva</b></sub></td>
+</tr>
+</table>
+
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ### <code>03</code>&nbsp; FEATURED PROJECTS
 
@@ -135,13 +142,13 @@ Creating digital interfaces, experimenting with web technologies and exploring p
 <sub><code>Placeholder cards. Replace each repository link with a specific project once published.</code></sub>
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ### <code>04</code>&nbsp; GITHUB ACTIVITY
 
 <div align="center">
 
-<a href="https://github.com/cdevanarayanaraju"><img src="https://ghchart.rshah.org/D6B46A/cdevanarayanaraju" width="95%" alt="GitHub contribution graph" /></a>
+<img src="https://raw.githubusercontent.com/cdevanarayanaraju/cdevanarayanaraju/output/github-snake-dark.svg" width="95%" alt="Animated GitHub contribution graph" />
 
 <br><br>
 
@@ -149,7 +156,7 @@ Creating digital interfaces, experimenting with web technologies and exploring p
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
 ### <code>05</code>&nbsp; CONNECT
 
