@@ -97,6 +97,15 @@ I like understanding how things work, then building practical projects that appl
 </tr>
 </table>
 
+<table>
+<tr><td colspan="3" align="center"><code>GRAPHIC DESIGN</code></td></tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=ps" width="52" height="52" alt="Photoshop" /><br><sub><b>Photoshop</b></sub></td>
+<td align="center" width="140"><a href="https://birthday-surprise-web-plum.vercel.app/" target="_blank"><img src="https://skillicons.dev/icons?i=vercel" width="52" height="52" alt="Illustrator" /><br><sub><b>Illustrator</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=canva" width="52" height="52" alt="Canva" /><br><sub><b>Canva</b></sub></td>
+</tr>
+</table>
+
 </div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
