@@ -1,146 +1,168 @@
-
-<!-- ===================================================== -->
-<!--             FUTURISTIC BLACK & GOLD PROFILE            -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:3A2B10,100:C49A36&height=220&section=header&text=Cholaraju%20Deva%20Narayana%20Raju&fontSize=58&fontColor=F5D47A&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20DEVELOPER%20%7C%20INNOVATOR&descSize=16&descAlignY=60&descColor=FFFFFF" width="100%"/>
+<h1>CHOLARAJU DEVA NARAYANA RAJU</h1>
 
-<br/>
+<code>AI DEVELOPER &nbsp;|&nbsp; DESIGNER &nbsp;|&nbsp; BUILDER</code>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=E8BD59&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe.;Building+intelligent+solutions.;Learning.+Building.+Innovating.;Turning+ideas+into+reality." alt="Typing SVG"/>
+<br>
 
-<br/>
+**Think with purpose. Build with precision.**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=cdevanarayanaraju&label=PROFILE+VIEWS&color=C49A36&style=flat-square)](https://github.com/cdevanarayanaraju)
+I build intelligent systems, explore emerging technology and turn ideas into refined digital experiences.
+
+<a href="https://github.com/cdevanarayanaraju"><img src="https://img.shields.io/badge/GitHub-D6B46A?style=flat-square&logo=github&logoColor=08090B" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-101114?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Q2QjQ2QSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" /></a>
+<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-101114?style=flat-square&logo=gmail&logoColor=D6B46A" alt="Email" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=cdevanarayanaraju&label=PROFILE%20VISITORS&color=D6B46A&style=flat-square" alt="Profile visitors" />
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+### <code>01</code>&nbsp; ABOUT
 
-```yaml
-Name: Cholaraju Deva Narayana Raju
-Role: Developer & AI Enthusiast
-Focus:
-  - Artificial Intelligence
-  - Machine Learning
-  - Python Development
-  - Software Engineering
-  - Web Development
+<table width="100%">
+<tr>
+<td valign="top" width="58%">
 
-Currently:
-  - Building projects
-  - Learning new technologies
-  - Exploring AI innovations
+**The person behind the code**
 
-Philosophy: "Think beyond limits. Build beyond expectations."
-```
+I'm Cholaraju Deva Narayana Raju, an AI-focused developer with a strong interest in design, software engineering and creative technology.
 
-<br/>
+I like understanding how things work, then building practical projects that apply the idea. I treat technology as a craft: curious at the start, deliberate in the middle, refined at the end.
+
+**Approach:** `Understand` → `Design` → `Build` → `Improve`
+
+</td>
+<td valign="top" width="42%">
+
+**Current focus**
+
+- Artificial Intelligence
+- Machine Learning
+- Python Development
+- Computer Vision
+- Creative Technology
+
+**Mindset**
+
+`Curiosity > Assumptions`
+`Creation > Consumption`
+
+</td>
+</tr>
+</table>
+
+---
+
+### <code>02</code>&nbsp; TECHNOLOGY STACK
 
 <div align="center">
 
-**I believe in building things that matter.**
+<table>
+<tr><td colspan="4" align="center"><code>PROGRAMMING &amp; WEB</code></td></tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=py" width="52" height="52" alt="Python" /><br><sub><b>Python</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=html" width="52" height="52" alt="HTML5" /><br><sub><b>HTML5</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=css" width="52" height="52" alt="CSS3" /><br><sub><b>CSS3</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=js" width="52" height="52" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
+</tr>
+</table>
 
-Exploring technology, solving problems, and continuously improving my craft.
+<table>
+<tr><td colspan="4" align="center"><code>AI &amp; MACHINE LEARNING</code></td></tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=tensorflow" width="52" height="52" alt="TensorFlow" /><br><sub><b>TensorFlow</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=pytorch" width="52" height="52" alt="PyTorch" /><br><sub><b>PyTorch</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=opencv" width="52" height="52" alt="OpenCV" /><br><sub><b>OpenCV</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=sklearn" width="52" height="52" alt="Scikit-learn" /><br><sub><b>Scikit-learn</b></sub></td>
+</tr>
+</table>
+
+<table>
+<tr><td colspan="4" align="center"><code>TOOLS &amp; CREATIVE WORK</code></td></tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="Git" /><br><sub><b>Git</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="GitHub" /><br><sub><b>GitHub</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=vscode" width="52" height="52" alt="VS Code" /><br><sub><b>VS Code</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=figma" width="52" height="52" alt="Figma" /><br><sub><b>Figma</b></sub></td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-## ◈ TECHNOLOGY ARSENAL
+### <code>03</code>&nbsp; FEATURED PROJECTS
+
+<table width="100%">
+<tr>
+<td valign="top" width="50%">
+
+<code>CARD 01</code>
+
+**AI & Intelligent Systems**
+
+Building practical AI applications involving computer vision, automation and machine learning.
+
+<img src="https://skillicons.dev/icons?i=py,opencv,tensorflow" height="36" alt="Python, OpenCV, TensorFlow" />
+
+<sub>`Python` · `AI` · `Computer Vision`</sub>
+
+<a href="https://github.com/cdevanarayanaraju?tab=repositories"><img src="https://img.shields.io/badge/Repository-D6B46A?style=flat-square&logo=github&logoColor=08090B" alt="Repository" /></a>
+
+</td>
+<td valign="top" width="50%">
+
+<code>CARD 02</code>
+
+**Web & Digital Experiences**
+
+Creating digital interfaces, experimenting with web technologies and exploring product experiences.
+
+<img src="https://skillicons.dev/icons?i=html,css,js,figma" height="36" alt="HTML, CSS, JavaScript, Figma" />
+
+<sub>`HTML` · `CSS` · `JavaScript` · `Design`</sub>
+
+<a href="https://github.com/cdevanarayanaraju?tab=repositories"><img src="https://img.shields.io/badge/Repository-D6B46A?style=flat-square&logo=github&logoColor=08090B" alt="Repository" /></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<sub><code>Placeholder cards. Replace each repository link with a specific project once published.</code></sub>
+</div>
+
+---
+
+### <code>04</code>&nbsp; GITHUB ACTIVITY
 
 <div align="center">
 
-### Languages & Development
+<a href="https://github.com/cdevanarayanaraju"><img src="https://ghchart.rshah.org/D6B46A/cdevanarayanaraju" width="95%" alt="GitHub contribution graph" /></a>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" />
+<br><br>
 
-### AI & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=windows,github,figma&theme=dark" />
+<img src="https://streak-stats.demolab.com/?user=cdevanarayanaraju&hide_border=false&border=252525&background=101114&ring=D6B46A&fire=D6B46A&currStreakLabel=D6B46A&currStreakNum=F4F1EA&sideLabels=A1A1AA&sideNums=F4F1EA&dates=A1A1AA&stroke=252525&border_radius=8" height="165" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## ◈ GITHUB INTELLIGENCE
+### <code>05</code>&nbsp; CONNECT
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=cdevanarayanaraju&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E8BD59&icon_color=E8BD59&text_color=FFFFFF&ring_color=E8BD59&include_all_commits=true"/>
+<a href="https://github.com/cdevanarayanaraju"><img src="https://img.shields.io/badge/GitHub-D6B46A?style=flat-square&logo=github&logoColor=08090B" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-D6B46A?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzA4MDkwQiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" /></a>
+<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-D6B46A?style=flat-square&logo=gmail&logoColor=08090B" alt="Email" /></a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cdevanarayanaraju&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E8BD59&text_color=FFFFFF"/>
+<br><br>
 
-<br/><br/>
+<code>THINK WITH PURPOSE. BUILD WITH PRECISION.</code>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=cdevanarayanaraju&theme=dark&hide_border=true&background=0D0D0D&ring=E8BD59&fire=E8BD59&currStreakLabel=E8BD59&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
-
-</div>
-
----
-
-## ◈ FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/cdevanarayanaraju/PROJECT_ONE">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=cdevanarayanaraju&repo=PROJECT_ONE&hide_border=true&bg_color=0D0D0D&title_color=E8BD59&icon_color=E8BD59&text_color=FFFFFF"/>
-</a>
-
-<a href="https://github.com/cdevanarayanaraju/PROJECT_TWO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=cdevanarayanaraju&repo=PROJECT_TWO&hide_border=true&bg_color=0D0D0D&title_color=E8BD59&icon_color=E8BD59&text_color=FFFFFF"/>
-</a>
-
-</div>
-
----
-
-## ◈ CONTRIBUTION MATRIX
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/cdevanarayanaraju/cdevanarayanaraju/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation"/>
-
-</div>
-
----
-
-## ◈ CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/cdevanarayanaraju">
-<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=E8BD59"/>
-</a>
-
-<a href="https://www.linkedin.com/in/www.linkedin.com/in/deva-narayana-raju-cholaraju-065432323/">
-<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=E8BD59"/>
-</a>
-
-<a href="mailto:cdnraju2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=E8BD59"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C49A36,50:3A2B10,100:080808&height=120&section=footer"/>
-
-### 「 THE FUTURE IS BUILT, NOT WAITED FOR. 」
-
-**Think. Create. Innovate.**
-
-<sub>© YOUR_NAME | Crafted with passion.</sub>
+<sub>© 2026 Cholaraju Deva Narayana Raju</sub>
 
 </div>
